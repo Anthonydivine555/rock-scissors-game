@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>rock-scissors game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>rock paper scissors</h1>
+    <div class="choose-play">
+      <div class="game-play" data-move ="rock">
+        <img src="image/rock-emoji.png" alt="">
+      </div>
+      <div class="game-play" data-move ="paper">
+        <img src="image/paper-emoji.png" alt="">
+      </div>
+      <div class="game-play" data-move ="scissors">
+        <img src="image/scissors-emoji.png" alt="">
+      </div>
+    </div>
+    <div class="result-container"></div>
+  
+    <div class="result-statement"></div>
+  
+    <div class="record">
+    
+    </div>
+
+    <button onclick="resetScore()">reset-score</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
